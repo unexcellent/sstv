@@ -20,5 +20,6 @@ mod iss_recordings;
 #[cfg(feature = "mp3")]
 mod mp3_feature;
 mod real_world;
+mod timing_jumps;
 #[cfg(feature = "wav")]
 mod wav_feature;
